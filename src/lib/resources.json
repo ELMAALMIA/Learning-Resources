@@ -1,0 +1,217 @@
+{
+  "categories": [
+    
+    {
+      "name": "Algorithms",
+      "resources": [
+        {
+          "title": "Introduction to Algorithms, Spring 2020",
+          "url": "https://www.youtube.com/playlist?list=PLUl4u3cNGP63EdVPNLG3ToM6LaEUuStEY",
+          "type": "youtube"
+        },
+        {
+          "title": "Abdul Bari - Algorithms Channel",
+          "url": "https://www.youtube.com/@abdul_bari/videos",
+          "type": "youtube"
+        },
+        {
+          "title": "CS 1332 Data Structures & Algorithms Visualization Tool",
+          "url": "https://csvistool.com/",
+          "type": "tool"
+        }
+      ]
+    },
+    {
+      "name": "APIs",
+      "resources": [
+        {
+          "title": "APIs for Beginners - How to use an API (Full Course / Tutorial)",
+          "url": "https://www.youtube.com/watch?v=WXsD0ZgxjRw",
+          "type": "youtube"
+        },
+        {
+          "title": "REST API Basics Outline",
+          "url": "https://restapitutorial.com/introduction?mcp_token=eyJwaWQiOjM4ODg3MTcsInNpZCI6ODQ4OTU3ODgwLCJheCI6IjIzZmJmMGM5YjY0MDYzNDViOWEyZGM4YmRmZjIyNWM0IiwidHMiOjE3NjQ3NzU1NDksImV4cCI6MTc2NzE5NDc0OX0.cFGsI0QpItllJbf57F96a4IoxxyNqhC_Y9dAqJiN3Hw",
+          "type": "tutorial"
+        },
+        {
+          "title": "REST API Introduction",
+          "url": "https://www.geeksforgeeks.org/node-js/rest-api-introduction/?mcp_token=eyJwaWQiOjM4ODg3MTcsInNpZCI6ODQ4OTU3ODgwLCJheCI6IjZhOWNhZTBhYzI5YmI0ZTczNWQzOTM1Y2QxM2RmMTY2IiwidHMiOjE3NjQ3NzU1NTEsImV4cCI6MTc2NzE5NDc1MX0.OsJzxw23n1Q3ndf4KoMyKeCBxZAwkBk5gRJyagAOTI8",
+          "type": "tutorial"
+        }
+      ]
+    },
+    {
+      "name": "Computer Networking",
+      "resources": [
+        {
+          "title": "Computer Networking (Deepdive)",
+          "url": "https://www.youtube.com/watch?v=6G14NrjekLQ",
+          "type": "youtube"
+        },
+        {
+          "title": "Computer Networking Tutorial - Bits and Bytes of the Networking [12 HOURS]",
+          "url": "https://www.youtube.com/watch?v=PhjHXeMNpp8",
+          "type": "youtube"
+        },
+        {
+          "title": "Computer Networking Full Course - OSI Model Deep Dive with Real Life Examples",
+          "url": "https://www.youtube.com/watch?v=IPvYjXCsTg8",
+          "type": "youtube"
+        }
+      ]
+    },
+    {
+      "name": "DevOps",
+      "resources": [
+        {
+          "title": "DevOps CI/CD Explained in 100 Seconds",
+          "url": "https://www.youtube.com/watch?v=scEDHsr3APg",
+          "type": "youtube",
+          "author": "fireship"
+        },
+        {
+          "title": "The Complete DevOps Roadmap",
+          "url": "https://www.youtube.com/watch?v=6GQRb4fGvtk",
+          "type": "youtube"
+        },
+        {
+          "title": "DevOps Engineering Course for Beginners",
+          "url": "https://www.youtube.com/watch?v=j5Zsa_eOXeY",
+          "type": "youtube"
+        }
+      ]
+    },
+    {
+      "name": "AWS & Cloud",
+      "resources": [
+        {
+          "title": "AWS Tutorial for Beginners (2025) – Step-by-Step Guide to Cloud Computing",
+          "url": "https://www.youtube.com/watch?v=Nzv-tzU-UAw",
+          "type": "youtube"
+        },
+        {
+          "title": "DevOps from Zero to Hero: Build and Deploy a Production API",
+          "url": "https://www.youtube.com/watch?v=H5FAxTBuNM8",
+          "type": "youtube"
+        },
+        {
+          "title": "Docker Containers and Kubernetes Fundamentals – Full Hands-On Course",
+          "url": "https://www.youtube.com/watch?v=kTp5xUtcalw",
+          "type": "youtube"
+        }
+      ]
+    },
+    {
+      "name": "NGINX for Backend",
+      "resources": [
+        {
+          "title": "NGINX Tutorial for Beginners",
+          "url": "https://www.youtube.com/watch?v=9t9Mp0BGnyI",
+          "type": "youtube"
+        },
+        {
+          "title": "Apache vs NGINX",
+          "url": "https://www.youtube.com/watch?v=9nyiY-psbMs",
+          "type": "youtube"
+        },
+        {
+          "title": "Full NGINX Tutorial - Demo Project with Node.js, Docker",
+          "url": "https://www.youtube.com/watch?v=q8OleYuqntY",
+          "type": "youtube"
+        }
+      ]
+    },
+    {
+      "name": "System Design",
+      "resources": [
+        {
+          "title": "System Design for Beginners Course",
+          "url": "https://www.youtube.com/watch?v=m8Icp_Cid5o",
+          "type": "youtube"
+        },
+        {
+          "title": "System Design Concepts Course and Interview Prep",
+          "url": "https://www.youtube.com/watch?v=F2FmTdLtb_4",
+          "type": "youtube"
+        },
+        {
+          "title": "System Design was HARD until I Learned these 30 Concepts",
+          "url": "https://www.youtube.com/watch?v=s9Qh9fWeOAk",
+          "type": "youtube"
+        },
+        {
+          "title": "System Design Interview: A Step-By-Step Guide",
+          "url": "https://www.youtube.com/watch?v=i7twT3x5yv8",
+          "type": "youtube"
+        },
+        {
+          "title": "System Design: TINDER as a microservice architecture",
+          "url": "https://www.youtube.com/watch?v=tndzLznxq40",
+          "type": "youtube"
+        }
+      ]
+    },
+    {
+      "name": "Machine Learning",
+      "resources": [
+        {
+          "title": "Machine Learning for Everybody – Full Course freecode camp",
+          "url": "https://www.youtube.com/watch?v=i_LwzRVP7bg",
+          "type": "youtube"
+        },
+        {
+          "title": "All Machine Learning Concepts Explained in 22 Minutes",
+          "url": "https://www.youtube.com/watch?v=Fa_V9fP2tpU",
+          "type": "youtube"
+        },
+        {
+          "title": "AI Machine Learning",
+          "url": "https://www.youtube.com/watch?v=qNxrPri1V0I",
+          "type": "youtube"
+        }
+      ]
+    },
+    {
+      "name": "Agentic AI",
+      "resources": [
+        {
+          "title": "AI Agents Fundamentals In 21 Minutes",
+          "url": "https://www.youtube.com/watch?v=qU3fmidNbJE",
+          "type": "youtube"
+        },
+        {
+          "title": "Agentic AI Course - DeepLearning.ai",
+          "url": "https://www.deeplearning.ai/courses/agentic-ai/?mcp_token=eyJwaWQiOjM3NzIxOTAsInNpZCI6MTE3ODU1ODY2OCwiYXgiOiI2ZTEzN2YyZmEwZDQ0M2ZjZTI2ODQ4NzRlZDkxODFlMCIsInRzIjoxNzY0NzczODc0LCJleHAiOjE3NjcxOTMwNzR9.HG6FIVyyrwrlP6_UIMctZ9qce5jFih0uAkS3XxhaOjs",
+          "type": "course"
+        },
+        {
+          "title": "AI Agents Roadmap",
+          "url": "https://roadmap.sh/ai-agents?mcp_token=eyJwaWQiOjM3NzIxOTAsInNpZCI6MTE3ODU1ODY2OCwiYXgiOiIzM2I2YjM4ZmI1MzBiZDBkMzIwZTZhMDEyZjM2NGJlOSIsInRzIjoxNzY0NzczODc5LCJleHAiOjE3NjcxOTMwNzl9.Ur-bhEoCsA-u8-tsEzs12NC_ePHTL1Rm_F7LoD3G9Fs",
+          "type": "roadmap"
+        }
+      ]
+    },
+    {
+      "name": "C++",
+      "resources": [
+        {
+          "title": "C++ Full Course for free",
+          "url": "https://www.youtube.com/watch?v=-TkoO8Z07hI",
+          "type": "youtube",
+          "author": "Bro Code"
+        },
+        {
+          "title": "31 nooby C++ habits you need to ditch",
+          "url": "https://www.youtube.com/watch?v=i_wDa2AS_8w",
+          "type": "youtube"
+        },
+        {
+          "title": "How to REALLY learn C++",
+          "url": "https://www.youtube.com/watch?v=_zQqN5OYCCM",
+          "type": "youtube"
+        }
+      ]
+    }
+  ]
+}
